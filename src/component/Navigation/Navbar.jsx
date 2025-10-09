@@ -1,4 +1,7 @@
 import React from 'react';
+import logo from "../../assets/logo.png"
+import { Link } from 'react-router';
+import { FaGithub } from 'react-icons/fa';
 
 const Navbar = () => {
     return (
@@ -11,40 +14,26 @@ const Navbar = () => {
       <ul
         tabIndex={0}
         className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
-        <li><a>Item 1</a></li>
-        <li>
-          <a>Parent</a>
-          <ul className="p-2">
-            <li><a>Submenu 1</a></li>
-            <li><a>Submenu 2</a></li>
-          </ul>
-        </li>
-        <li><a>Item 3</a></li>
+        <li><Link to={'/'}>Home</Link></li>
+        <li> <Link to={'/apps'}>Apps</Link></li>
+        <li><Link to={'/installation'}>Installation</Link></li>
       </ul>
     </div>
-    <div>
-        <img src="" alt="" />
-         <a className="btn btn-ghost text-xl font-bold bg-gradient-to-r from-[#9F62F2] to-[#632EE3] bg-clip-text text-transparent">HERO.IO</a>
-    </div>
+    <Link to={'/'} className='flex items-center'>
+        <img className='w-[40px] h-[40px]' src={logo} alt="" />
+         <span className=" text-xl font-bold bg-gradient-to-r from-[#9F62F2] to-[#632EE3] bg-clip-text text-transparent">HERO.IO</span>
+    </Link>
    
   </div>
   <div className="navbar-center hidden lg:flex">
     <ul className="menu menu-horizontal px-1">
-      <li><a>Item 1</a></li>
-      <li>
-        <details>
-          <summary>Parent</summary>
-          <ul className="p-2">
-            <li><a>Submenu 1</a></li>
-            <li><a>Submenu 2</a></li>
-          </ul>
-        </details>
-      </li>
-      <li><a>Item 3</a></li>
+       <li><Link to={'/'}>Home</Link></li>
+        <li> <Link to={'/apps'}>Apps</Link></li>
+        <li><Link to={'/installation'}>Installation</Link></li>
     </ul>
   </div>
   <div className="navbar-end">
-    <a className="btn">Button</a>
+    <Link to='https://github.com/Sefat-Ullah-Fahad/' className="btn bg-gradient-to-r from-[#9F62F2] to-[#632EE3] text-white"> <FaGithub  className='w-[20px] h-[20px]' /> Contribute</Link>
   </div>
 </div>
     );
