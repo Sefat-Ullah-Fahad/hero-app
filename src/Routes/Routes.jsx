@@ -5,6 +5,7 @@ import Apps from "../component/Pages/Apps";
 import Roots from "../component/Lyaouts/Roots";
 import Installation from "../component/Pages/Installation";
 import Error from "../component/Pages/Error";
+import AppsDetails from "../component/Pages/AppsDetails";
 
 
 export const router = createBrowserRouter([
@@ -17,7 +18,7 @@ export const router = createBrowserRouter([
         path: "/",
         Component: Home,
         hydrateFallbackElement: <p>Loading.....</p>,
-        loader: () => fetch('./public/appsData.json')
+        // loader: () => fetch('./public/appsData.json')
       },
       {
         path: "/apps",
@@ -26,6 +27,10 @@ export const router = createBrowserRouter([
       {
         path: '/installation',
         Component: Installation
+      },
+      {
+        path: '/appsDetails/:id',
+        element: <AppsDetails></AppsDetails>
       }
     ],
   },

@@ -6,7 +6,7 @@
     "id": 1,
     "description": "Connect with friends, share updates, and join communities worldwide.",
     "size": 250,
-    "reviews": 10000000,
+    "reviews": "100K" ,
     "ratingAvg": 4.3,
     "downloads": "40M",
     "ratings": [
@@ -24,7 +24,7 @@
     "id": 2,
     "description": "Share photos, reels, and stories with friends and followers.",
     "size": 210,
-    "reviews": 9000000,
+    "reviews":" 90K",
     "ratingAvg": 4.5,
     "downloads": "35M",
     "ratings": [
@@ -42,7 +42,7 @@
     "id": 3,
     "description": "Fast and secure messaging with free voice and video calls.",
     "size": 160,
-    "reviews": 8500000,
+    "reviews":" 85K",
     "ratingAvg": 4.7,
     "downloads": "30M",
     "ratings": [
@@ -60,7 +60,7 @@
     "id": 4,
     "description": "Watch, upload, and share videos from around the world.",
     "size": 180,
-    "reviews": 12000000,
+    "reviews": "20K",
     "ratingAvg": 4.6,
     "downloads": "38M",
     "ratings": [
@@ -78,7 +78,7 @@
     "id": 5,
     "description": "Follow your interests and see what’s happening in real time.",
     "size": 120,
-    "reviews": 5000000,
+    "reviews":" 50K",
     "ratingAvg": 4.2,
     "downloads": "28M",
     "ratings": [
@@ -96,7 +96,7 @@
     "id": 6,
     "description": "Listen to millions of songs and podcasts anytime, anywhere.",
     "size": 110,
-    "reviews": 6700000,
+    "reviews":" 67K",
     "ratingAvg": 4.7,
     "downloads": "25M",
     "ratings": [
@@ -114,7 +114,7 @@
     "id": 7,
     "description": "Stream your favorite movies and shows anywhere you go.",
     "size": 280,
-    "reviews": 8900000,
+    "reviews":" 89K",
     "ratingAvg": 4.4,
     "downloads": "22M",
     "ratings": [
@@ -132,7 +132,7 @@
     "id": 8,
     "description": "Navigate, explore places, and get real-time traffic updates.",
     "size": 120,
-    "reviews": 9800000,
+    "reviews":" 98K",
     "ratingAvg": 4.7,
     "downloads": "20M",
     "ratings": [
@@ -142,5 +142,222 @@
       { "name": "4 star", "count": 2200000 },
       { "name": "5 star", "count": 5900000 }
     ]
-  }
+  },
+  {
+    "image": "https://i.ibb.co.com/xS1YHQzv/422089096-960e48d8-d774-418e-bb25-87d10114c889.jpg",
+    "title": "Google Drive",
+    "companyName": "Google LLC",
+    "id": 9,
+    "description": "Store and access your files securely from any device.",
+    "size": 150,
+    "reviews":" 70K",
+    "ratingAvg": 4.6,
+    "downloads": "18M",
+    "ratings": [
+      { "name": "1 star", "count": 300000 },
+      { "name": "2 star", "count": 400000 },
+      { "name": "3 star", "count": 700000 },
+      { "name": "4 star", "count": 2000000 },
+      { "name": "5 star", "count": 3600000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/9kLTB6bp/169506304-e59e07f3-6c81-4d45-b052-a8be96bb2d25.jpg",
+    "title": "Gmail",
+    "companyName": "Google LLC",
+    "id": 10,
+    "description": "Secure and reliable email for communication and business.",
+    "size": 130,
+    "reviews": "10K",
+    "ratingAvg": 4.8,
+    "downloads": "42M",
+    "ratings": [
+      { "name": "1 star", "count": 200000 },
+      { "name": "2 star", "count": 300000 },
+      { "name": "3 star", "count": 600000 },
+      { "name": "4 star", "count": 2200000 },
+      { "name": "5 star", "count": 5700000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/ynXcc5Qw/snapchat.jpg",
+    "title": "Snapchat",
+    "companyName": "Snap Inc.",
+    "id": 11,
+    "description": "Send snaps, chat with friends, and explore fun filters daily.",
+    "size": 140,
+    "reviews":" 75K",
+    "ratingAvg": 4.3,
+    "downloads": "27M",
+    "ratings": [
+      { "name": "1 star", "count": 500000 },
+      { "name": "2 star", "count": 600000 },
+      { "name": "3 star", "count": 900000 },
+      { "name": "4 star", "count": 2000000 },
+      { "name": "5 star", "count": 3500000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/qZHXm8n/150898219-10464249.png",
+    "title": "Telegram",
+    "companyName": "Telegram FZ-LLC",
+    "id": 12,
+    "description": "Fast, secure, and cloud-based messaging app.",
+    "size": 180,
+    "reviews":" 56K",
+    "ratingAvg": 4.5,
+    "downloads": "24M",
+    "ratings": [
+      { "name": "1 star", "count": 200000 },
+      { "name": "2 star", "count": 300000 },
+      { "name": "3 star", "count": 600000 },
+      { "name": "4 star", "count": 1800000 },
+      { "name": "5 star", "count": 2700000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/qL0jNnJh/36190322-8379992.jpg",
+    "title": "LinkedIn",
+    "companyName": "Microsoft Corporation",
+    "id": 13,
+    "description": "Build your professional profile and network with experts.",
+    "size": 200,
+    "reviews":" 60K",
+    "ratingAvg": 4.4,
+    "downloads": "19M",
+    "ratings": [
+      { "name": "1 star", "count": 300000 },
+      { "name": "2 star", "count": 400000 },
+      { "name": "3 star", "count": 700000 },
+      { "name": "4 star", "count": 1800000 },
+      { "name": "5 star", "count": 2800000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/LDFMPqPd/Pinterest.jpg",
+    "title": "Pinterest",
+    "companyName": "Pinterest Inc.",
+    "id": 14,
+    "description": "Discover ideas, recipes, and creative inspiration every day.",
+    "size": 160,
+    "reviews":" 53K",
+    "ratingAvg": 4.6,
+    "downloads": "21M",
+    "ratings": [
+      { "name": "1 star", "count": 200000 },
+      { "name": "2 star", "count": 300000 },
+      { "name": "3 star", "count": 600000 },
+      { "name": "4 star", "count": 1600000 },
+      { "name": "5 star", "count": 2600000 }
+    ]
+  },
+  {
+  "image": "https://i.ibb.co.com/8nMNWcV1/Call-Of-Duty-2003-Cover-Updated.jpg",
+  "title": "Call of Duty: Mobile",
+  "companyName": "Activision Publishing Inc.",
+  "id": 15,
+  "description": "Experience intense multiplayer and battle royale action with stunning graphics and iconic weapons.",
+  "size": 680,
+  "reviews":" 98K",
+  "ratingAvg": 4.6,
+  "downloads": "45M",
+  "ratings": [
+    { "name": "1 star", "count": 600000 },
+    { "name": "2 star", "count": 800000 },
+    { "name": "3 star", "count": 1100000 },
+    { "name": "4 star", "count": 3000000 },
+    { "name": "5 star", "count": 4300000 }
+  ]
+},
+  {
+    "image": "https://i.ibb.co.com/zW4LLT0c/150898223-10464230-1.png",
+    "title": "TikTok",
+    "companyName": "ByteDance Ltd.",
+    "id": 16,
+    "description": "Create and discover short-form videos from around the world.",
+    "size": 230,
+    "reviews": "100K",
+    "ratingAvg": 4.5,
+    "downloads": "50M",
+    "ratings": [
+      { "name": "1 star", "count": 700000 },
+      { "name": "2 star", "count": 800000 },
+      { "name": "3 star", "count": 1100000 },
+      { "name": "4 star", "count": 2500000 },
+      { "name": "5 star", "count": 5400000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/sdy1RSdt/146501475-dc80a368-7401-4ab5-b81c-6e08873b7b9d.jpg",
+    "title": "Zoom",
+    "companyName": "Zoom Video Communications",
+    "id": 17,
+    "description": "Join video meetings, webinars, and group calls instantly.",
+    "size": 190,
+    "reviews":" 67K",
+    "ratingAvg": 4.6,
+    "downloads": "32M",
+    "ratings": [
+      { "name": "1 star", "count": 300000 },
+      { "name": "2 star", "count": 400000 },
+      { "name": "3 star", "count": 700000 },
+      { "name": "4 star", "count": 2000000 },
+      { "name": "5 star", "count": 3300000 }
+    ]
+  },
+  {
+  "image": "https://i.ibb.co.com/JjJ9g2Pk/download.png",
+  "title": "Minecraft",
+  "companyName": "Mojang Studios",
+  "id": 18,
+  "description": "Explore infinite worlds and build everything from simple homes to grand castles in this creative sandbox game.",
+  "size": 350,
+  "reviews":" 87K",
+  "ratingAvg": 4.6,
+  "downloads": "40M",
+  "ratings": [
+    { "name": "1 star", "count": 400000 },
+    { "name": "2 star", "count": 500000 },
+    { "name": "3 star", "count": 800000 },
+    { "name": "4 star", "count": 2400000 },
+    { "name": "5 star", "count": 4600000 }
+  ]
+},
+ {
+  "image": "https://i.ibb.co.com/cKtyy1R4/unnamed-1.webp",
+  "title": "Clash of Clans",
+  "companyName": "Supercell",
+  "id": 19,
+  "description": "Build your village, raise a clan, and compete in epic clan wars with millions of players worldwide.",
+  "size": 290,
+  "reviews":" 92K",
+  "ratingAvg": 4.7,
+  "downloads": "38M",
+  "ratings": [
+    { "name": "1 star", "count": 350000 },
+    { "name": "2 star", "count": 400000 },
+    { "name": "3 star", "count": 700000 },
+    { "name": "4 star", "count": 2200000 },
+    { "name": "5 star", "count": 5550000 }
+  ]
+},
+ {
+  "image": "https://i.ibb.co.com/zhKG7YDQ/unnamed.webp",
+  "title": "PUBG Mobile",
+  "companyName": "Krafton Inc.",
+  "id": 20,
+  "description": "Join the ultimate battle royale! Land, loot, and fight to be the last one standing.",
+  "size": 750,
+  "reviews": "25K",
+  "ratingAvg": 4.4,
+  "downloads": "50M",
+  "ratings": [
+    { "name": "1 star", "count": 800000 },
+    { "name": "2 star", "count": 1000000 },
+    { "name": "3 star", "count": 1500000 },
+    { "name": "4 star", "count": 3500000 },
+    { "name": "5 star", "count": 5700000 }
+  ]
+}
+
 ]
