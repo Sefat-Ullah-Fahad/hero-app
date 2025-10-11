@@ -1,0 +1,362 @@
+[
+  {
+    "image": "https://i.ibb.co.com/LX3HRK5W/fb.jpg",
+    "title": "Facebook",
+    "companyName": "Meta Platforms Inc.",
+    "id": 1,
+    "description": "Connect with friends, share updates, and join communities worldwide.",
+    "size": 250,
+    "reviews": 10000000,
+    "ratingAvg": 4.3,
+    "downloads": "40M",
+    "ratings": [
+      { "name": "1 star", "count": 500000 },
+      { "name": "2 star", "count": 800000 },
+      { "name": "3 star", "count": 1200000 },
+      { "name": "4 star", "count": 2500000 },
+      { "name": "5 star", "count": 5000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/m54ztfk6/18246125-v982-d3-04.jpg",
+    "title": "Instagram",
+    "companyName": "Meta Platforms Inc.",
+    "id": 2,
+    "description": "Share photos, reels, and stories with friends and followers.",
+    "size": 210,
+    "reviews": 9000000,
+    "ratingAvg": 4.5,
+    "downloads": "35M",
+    "ratings": [
+      { "name": "1 star", "count": 400000 },
+      { "name": "2 star", "count": 600000 },
+      { "name": "3 star", "count": 900000 },
+      { "name": "4 star", "count": 2500000 },
+      { "name": "5 star", "count": 4600000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/SDH1GV9t/3049282-410199-PD37-U2-851.jpg",
+    "title": "WhatsApp",
+    "companyName": "Meta Platforms Inc.",
+    "id": 3,
+    "description": "Fast and secure messaging with free voice and video calls.",
+    "size": 160,
+    "reviews": 8500000,
+    "ratingAvg": 4.7,
+    "downloads": "30M",
+    "ratings": [
+      { "name": "1 star", "count": 300000 },
+      { "name": "2 star", "count": 500000 },
+      { "name": "3 star", "count": 800000 },
+      { "name": "4 star", "count": 2200000 },
+      { "name": "5 star", "count": 4700000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/GQ0MBww1/2448079-330685-P9-SESK-66.jpg",
+    "title": "YouTube",
+    "companyName": "Google LLC",
+    "id": 4,
+    "description": "Watch, upload, and share videos from around the world.",
+    "size": 180,
+    "reviews": 12000000,
+    "ratingAvg": 4.6,
+    "downloads": "38M",
+    "ratings": [
+      { "name": "1 star", "count": 600000 },
+      { "name": "2 star", "count": 700000 },
+      { "name": "3 star", "count": 1000000 },
+      { "name": "4 star", "count": 3000000 },
+      { "name": "5 star", "count": 6700000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/mfJ3xdn/57642948-sl-z-072523-61700-01.jpg",
+    "title": "X (Twitter)",
+    "companyName": "X Corp.",
+    "id": 5,
+    "description": "Follow your interests and see what’s happening in real time.",
+    "size": 120,
+    "reviews": 5000000,
+    "ratingAvg": 4.2,
+    "downloads": "28M",
+    "ratings": [
+      { "name": "1 star", "count": 400000 },
+      { "name": "2 star", "count": 500000 },
+      { "name": "3 star", "count": 700000 },
+      { "name": "4 star", "count": 1600000 },
+      { "name": "5 star", "count": 1800000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/CpPwggtx/2152009924.jpg",
+    "title": "Spotify",
+    "companyName": "Spotify AB",
+    "id": 6,
+    "description": "Listen to millions of songs and podcasts anytime, anywhere.",
+    "size": 110,
+    "reviews": 6700000,
+    "ratingAvg": 4.7,
+    "downloads": "25M",
+    "ratings": [
+      { "name": "1 star", "count": 250000 },
+      { "name": "2 star", "count": 300000 },
+      { "name": "3 star", "count": 600000 },
+      { "name": "4 star", "count": 1600000 },
+      { "name": "5 star", "count": 3950000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/fdXfv0QJ/netflix-mobile-application-logo-free-png.webp",
+    "title": "Netflix",
+    "companyName": "Netflix Inc.",
+    "id": 7,
+    "description": "Stream your favorite movies and shows anywhere you go.",
+    "size": 280,
+    "reviews": 8900000,
+    "ratingAvg": 4.4,
+    "downloads": "22M",
+    "ratings": [
+      { "name": "1 star", "count": 400000 },
+      { "name": "2 star", "count": 600000 },
+      { "name": "3 star", "count": 900000 },
+      { "name": "4 star", "count": 2200000 },
+      { "name": "5 star", "count": 4800000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/b59D5JM1/154661075-12d2f413-1359-4c1d-9262-65d3ae5d6d00.jpg",
+    "title": "Google Maps",
+    "companyName": "Google LLC",
+    "id": 8,
+    "description": "Navigate, explore places, and get real-time traffic updates.",
+    "size": 120,
+    "reviews": 9800000,
+    "ratingAvg": 4.7,
+    "downloads": "20M",
+    "ratings": [
+      { "name": "1 star", "count": 400000 },
+      { "name": "2 star", "count": 500000 },
+      { "name": "3 star", "count": 800000 },
+      { "name": "4 star", "count": 2200000 },
+      { "name": "5 star", "count": 5900000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/9YkG6zJ/google-drive.jpg",
+    "title": "Google Drive",
+    "companyName": "Google LLC",
+    "id": 9,
+    "description": "Store and access your files securely from any device.",
+    "size": 150,
+    "reviews": 7000000,
+    "ratingAvg": 4.6,
+    "downloads": "18M",
+    "ratings": [
+      { "name": "1 star", "count": 300000 },
+      { "name": "2 star", "count": 400000 },
+      { "name": "3 star", "count": 700000 },
+      { "name": "4 star", "count": 2000000 },
+      { "name": "5 star", "count": 3600000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/nP6Lg4R/gmail.jpg",
+    "title": "Gmail",
+    "companyName": "Google LLC",
+    "id": 10,
+    "description": "Secure and reliable email for communication and business.",
+    "size": 130,
+    "reviews": 11000000,
+    "ratingAvg": 4.8,
+    "downloads": "42M",
+    "ratings": [
+      { "name": "1 star", "count": 200000 },
+      { "name": "2 star", "count": 300000 },
+      { "name": "3 star", "count": 600000 },
+      { "name": "4 star", "count": 2200000 },
+      { "name": "5 star", "count": 5700000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/tDbhqY5/snapchat.jpg",
+    "title": "Snapchat",
+    "companyName": "Snap Inc.",
+    "id": 11,
+    "description": "Send snaps, chat with friends, and explore fun filters daily.",
+    "size": 140,
+    "reviews": 7500000,
+    "ratingAvg": 4.3,
+    "downloads": "27M",
+    "ratings": [
+      { "name": "1 star", "count": 500000 },
+      { "name": "2 star", "count": 600000 },
+      { "name": "3 star", "count": 900000 },
+      { "name": "4 star", "count": 2000000 },
+      { "name": "5 star", "count": 3500000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/bXwN6Kp/telegram.jpg",
+    "title": "Telegram",
+    "companyName": "Telegram FZ-LLC",
+    "id": 12,
+    "description": "Fast, secure, and cloud-based messaging app.",
+    "size": 180,
+    "reviews": 5600000,
+    "ratingAvg": 4.5,
+    "downloads": "24M",
+    "ratings": [
+      { "name": "1 star", "count": 200000 },
+      { "name": "2 star", "count": 300000 },
+      { "name": "3 star", "count": 600000 },
+      { "name": "4 star", "count": 1800000 },
+      { "name": "5 star", "count": 2700000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/sCz6k0W/linkedin.jpg",
+    "title": "LinkedIn",
+    "companyName": "Microsoft Corporation",
+    "id": 13,
+    "description": "Build your professional profile and network with experts.",
+    "size": 200,
+    "reviews": 6000000,
+    "ratingAvg": 4.4,
+    "downloads": "19M",
+    "ratings": [
+      { "name": "1 star", "count": 300000 },
+      { "name": "2 star", "count": 400000 },
+      { "name": "3 star", "count": 700000 },
+      { "name": "4 star", "count": 1800000 },
+      { "name": "5 star", "count": 2800000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/0qZdx3N/pinterest.jpg",
+    "title": "Pinterest",
+    "companyName": "Pinterest Inc.",
+    "id": 14,
+    "description": "Discover ideas, recipes, and creative inspiration every day.",
+    "size": 160,
+    "reviews": 5300000,
+    "ratingAvg": 4.6,
+    "downloads": "21M",
+    "ratings": [
+      { "name": "1 star", "count": 200000 },
+      { "name": "2 star", "count": 300000 },
+      { "name": "3 star", "count": 600000 },
+      { "name": "4 star", "count": 1600000 },
+      { "name": "5 star", "count": 2600000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/sbVkbGZ/reddit.jpg",
+    "title": "Reddit",
+    "companyName": "Reddit Inc.",
+    "id": 15,
+    "description": "Dive into communities and discussions on any topic you like.",
+    "size": 170,
+    "reviews": 4200000,
+    "ratingAvg": 4.3,
+    "downloads": "16M",
+    "ratings": [
+      { "name": "1 star", "count": 300000 },
+      { "name": "2 star", "count": 400000 },
+      { "name": "3 star", "count": 600000 },
+      { "name": "4 star", "count": 1300000 },
+      { "name": "5 star", "count": 2000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/xzzWm9s/tiktok.jpg",
+    "title": "TikTok",
+    "companyName": "ByteDance Ltd.",
+    "id": 16,
+    "description": "Create and discover short-form videos from around the world.",
+    "size": 230,
+    "reviews": 10000000,
+    "ratingAvg": 4.5,
+    "downloads": "50M",
+    "ratings": [
+      { "name": "1 star", "count": 700000 },
+      { "name": "2 star", "count": 800000 },
+      { "name": "3 star", "count": 1100000 },
+      { "name": "4 star", "count": 2500000 },
+      { "name": "5 star", "count": 5400000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/5nJ8yZb/zoom.jpg",
+    "title": "Zoom",
+    "companyName": "Zoom Video Communications",
+    "id": 17,
+    "description": "Join video meetings, webinars, and group calls instantly.",
+    "size": 190,
+    "reviews": 6700000,
+    "ratingAvg": 4.6,
+    "downloads": "32M",
+    "ratings": [
+      { "name": "1 star", "count": 300000 },
+      { "name": "2 star", "count": 400000 },
+      { "name": "3 star", "count": 700000 },
+      { "name": "4 star", "count": 2000000 },
+      { "name": "5 star", "count": 3300000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/txK2k9d/amazon.jpg",
+    "title": "Amazon Shopping",
+    "companyName": "Amazon Inc.",
+    "id": 18,
+    "description": "Shop millions of products with fast delivery and secure checkout.",
+    "size": 220,
+    "reviews": 9500000,
+    "ratingAvg": 4.7,
+    "downloads": "45M",
+    "ratings": [
+      { "name": "1 star", "count": 400000 },
+      { "name": "2 star", "count": 500000 },
+      { "name": "3 star", "count": 900000 },
+      { "name": "4 star", "count": 2600000 },
+      { "name": "5 star", "count": 5100000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/9qTdq3y/uber.jpg",
+    "title": "Uber",
+    "companyName": "Uber Technologies Inc.",
+    "id": 19,
+    "description": "Book rides and food deliveries in minutes with one tap.",
+    "size": 170,
+    "reviews": 6100000,
+    "ratingAvg": 4.4,
+    "downloads": "26M",
+    "ratings": [
+      { "name": "1 star", "count": 300000 },
+      { "name": "2 star", "count": 400000 },
+      { "name": "3 star", "count": 600000 },
+      { "name": "4 star", "count": 1600000 },
+      { "name": "5 star", "count": 3200000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/fH7r7Fk/airbnb.jpg",
+    "title": "Airbnb",
+    "companyName": "Airbnb Inc.",
+    "id": 20,
+    "description": "Book unique stays and experiences around the world.",
+    "size": 200,
+    "reviews": 4800000,
+    "ratingAvg": 4.5,
+    "downloads": "23M",
+    "ratings": [
+      { "name": "1 star", "count": 200000 },
+      { "name": "2 star", "count": 300000 },
+      { "name": "3 star", "count": 500000 },
+      { "name": "4 star", "count": 1500000 },
+      { "name": "5 star", "count": 2300000 }
+    ]
+  }
+]

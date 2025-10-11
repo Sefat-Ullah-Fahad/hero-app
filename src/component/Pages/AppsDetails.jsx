@@ -9,6 +9,7 @@ import star from "../../assets/icon-ratings.png";
 import review from "../../assets/icon-review.png";
 import { ToastContainer, toast } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
+import PageError from "./PageError";
 
 const AppsDetails = () => {
   const { id } = useParams();
@@ -25,7 +26,7 @@ const AppsDetails = () => {
   }, [app]);
 
   if (loading) return <p>Loading.....</p>;
-  if (!app) return <p>App not found!</p>;
+  if (!app) return <PageError></PageError>
 
   const {
     image,
