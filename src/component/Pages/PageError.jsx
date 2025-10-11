@@ -19,10 +19,10 @@ const Error = () => {
           className="w-full max-w-md mb-6 animate-fadeIn"
         />
         <h1 className="text-3xl sm:text-4xl font-bold text-gray-800 mb-2">
-          Oops, page not found!
+          Oops, Apps not found!
         </h1>
         <p className="text-gray-600 mb-6 text-sm sm:text-base">
-          The page you are looking for is not available or might have been removed.
+          The Apps you are looking for is not available or might have been removed.
         </p>
 
         <Link

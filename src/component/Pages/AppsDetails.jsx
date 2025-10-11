@@ -63,6 +63,9 @@ const AppsDetails = () => {
   // ⭐ max rating বের করা (bar chart width হিসাবের জন্য)
   const maxRatingCount = ratings ? Math.max(...ratings.map((r) => r.count)) : 1;
 
+
+
+
   return (
     <div className="bg-[#d2d2d2a5]">
       <div className="max-w-7xl mx-auto min-h-screen px-4 sm:px-6 lg:px-8 py-10">
