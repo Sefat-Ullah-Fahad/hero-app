@@ -5,7 +5,7 @@ import { Link } from 'react-router';
 
 const AllApps = ({app}) => {
     
-      const {image, title, companyName, downloads, ratingAvg, id} = app
+      const {image, title, downloads, ratingAvg, id} = app
 
     return (
    
@@ -24,7 +24,7 @@ const AllApps = ({app}) => {
   {/* Content Section */}
   <div className="px-4 sm:px-5 pt-3 pb-5 text-center sm:text-left">
     <h3 className="mb-2 text-base sm:text-lg md:text-xl font-semibold text-gray-800">
-      {companyName}
+      {title}
     </h3>
 
     <div className="flex flex-col sm:flex-row sm:justify-between gap-3 mb-2">

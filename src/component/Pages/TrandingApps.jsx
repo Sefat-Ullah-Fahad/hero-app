@@ -1,16 +1,17 @@
 import React from "react";
 import { FaStar } from "react-icons/fa";
 import { MdDownload } from "react-icons/md";
+import { Link } from "react-router";
 
 const TrandingApps = ({ app }) => {
 
 
-  const {image, title, companyName, downloads, ratingAvg} = app
+  const {image, title, companyName, downloads, ratingAvg, id} = app
 
   return (
     
 
-   <div className="card bg-base-100 shadow-sm mt-8 w-full max-w-xs sm:max-w-sm md:max-w-md lg:max-w-lg mx-auto transition-transform duration-300 hover:scale-105">
+   <Link to={`/appsDetails/${id}`} className="card bg-base-100 shadow-sm mt-8 w-full max-w-xs sm:max-w-sm md:max-w-md lg:max-w-lg mx-auto transition-transform duration-300 hover:scale-105">
   {/* Image Section */}
   <figure className="px-3 pt-3 sm:px-4 sm:pt-4">
     <img
@@ -31,7 +32,7 @@ const TrandingApps = ({ app }) => {
       {/* Downloads */}
       <div className="bg-gray-200 px-3 sm:px-4 py-2 rounded-md text-[rgba(0,211,144,1)] flex justify-center sm:justify-start">
         <span className="flex items-center font-semibold text-sm sm:text-base">
-          <MdDownload className="mr-2 w-4 h-4 sm:w-5 sm:h-5" /> {downloads}M
+          <MdDownload className="mr-2 w-4 h-4 sm:w-5 sm:h-5" /> {downloads}
         </span>
       </div>
 
@@ -43,7 +44,7 @@ const TrandingApps = ({ app }) => {
       </div>
     </div>
   </div>
-</div>
+</Link>
 
     
   );
