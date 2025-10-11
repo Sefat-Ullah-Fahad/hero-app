@@ -22,7 +22,7 @@ const InstalledApps = () => {
     setInstalledIds(savedIds);
   }, []);
 
-  // 🔹 যদি main data বা page এখনো লোড না হয়, তাহলে loading দেখাও
+//  loading
   if (loading || pageLoading) return <Loading />;
 
   // Filter only installed apps from main app list

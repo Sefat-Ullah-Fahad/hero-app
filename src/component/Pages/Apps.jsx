@@ -39,7 +39,7 @@ const Apps = ({ urlId }) => {
     const term = search.trim().toLowerCase();
 
     if (term === "") {
-      setSearchedApps(apps); // input খালি হলে সব apps দেখাবে
+      setSearchedApps(apps); // input  apps দেখাবে
       setSearchLoading(false);
       return;
     }
@@ -59,7 +59,7 @@ const Apps = ({ urlId }) => {
 
   if (pageLoading) return <Loading />;
 
-  // ভুল URL id হলে error দেখাবে
+  //  URL id  error 
   if (selectedAppId === "error") {
     return (
       <div className="flex flex-col items-center justify-center min-h-screen">
@@ -74,7 +74,7 @@ const Apps = ({ urlId }) => {
     );
   }
 
-  // কোনো app select করলে AppsDetails দেখাবে
+  //  app select AppsDetails 
   if (selectedAppId) {
     return (
       <AppsDetails

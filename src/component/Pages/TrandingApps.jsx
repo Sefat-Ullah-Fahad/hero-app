@@ -11,7 +11,7 @@ const TrandingApps = ({ app }) => {
   return (
     
 
-   <Link to={`/appsDetails/${id}`} className="card bg-base-100 shadow-sm mt-8 w-full max-w-xs sm:max-w-sm md:max-w-md lg:max-w-lg mx-auto transition-transform duration-300 hover:scale-105">
+   <Link to={`./appsDetails/${id}`} className="card bg-base-100 shadow-sm mt-8 w-full max-w-xs sm:max-w-sm md:max-w-md lg:max-w-lg mx-auto transition-transform duration-300 hover:scale-105">
   {/* Image Section */}
   <figure className="px-3 pt-3 sm:px-4 sm:pt-4">
     <img

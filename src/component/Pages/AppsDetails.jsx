@@ -1,6 +1,3 @@
-
-
-
 import React, { useState, useEffect } from "react";
 import { useParams } from "react-router";
 import useApps from "../../Hooks/useApps";
@@ -14,19 +11,22 @@ import PageError from "./PageError";
 const AppsDetails = () => {
   const { id } = useParams();
   const { apps, loading } = useApps();
-  const app = apps?.find((a) => String(a.id) === id);
   const [installed, setInstalled] = useState(false);
 
-  // ✅ পেজে ঢোকার সময় localStorage থেকে চেক করবে
   useEffect(() => {
-    const savedIds = JSON.parse(localStorage.getItem("installedAppIds")) || [];
-    if (app && savedIds.includes(app.id)) {
+    const savedIds = JSON.parse(localStorage.getItem("installedAppIds") || '[]') ;
+
+    if (savedIds.includes(id)) {
       setInstalled(true);
     }
-  }, [app]);
+  }, [id]);
 
   if (loading) return <p>Loading.....</p>;
-  if (!app) return <PageError></PageError>
+  console.log("apps",apps)
+  const app = apps?.find((a) => String(a.id) === id);
+  
+
+  if (!app) return <PageError></PageError>;
 
   const {
     image,
@@ -60,11 +60,7 @@ const AppsDetails = () => {
     });
   };
 
-  // ⭐ max rating বের করা (bar chart width হিসাবের জন্য)
   const maxRatingCount = ratings ? Math.max(...ratings.map((r) => r.count)) : 1;
-
-
-
 
   return (
     <div className="bg-[#d2d2d2a5]">
@@ -174,7 +170,7 @@ const AppsDetails = () => {
         </div>
       </div>
 
-      {/* ✅ Toast Container এখানে রাখতে হবে */}
+      {/* ✅ Toast Container */}
       <ToastContainer />
     </div>
   );
